@@ -13,3 +13,4 @@ sys-apps/gptfdisk
 sys-process/bottom
 app-shells/brush
 app-metrics/node_exporter
+net-misc/provisioner

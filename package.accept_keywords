@@ -45,3 +45,4 @@ app-shells/powerline-go ~amd64 ~arm64
 gui-apps/wtype ~amd64 ~arm64
 # The live ebuild, to match the OpenZFS master linux-kernel-build builds in
 =sys-fs/zfs-9999 **
+net-misc/provisioner ~amd64 ~arm64
