@@ -24,8 +24,8 @@ x11-misc/vju ~amd64 ~arm64
 media-video/scream ~amd64 ~arm64
 media-libs/gst-rtsp-server ~arm64
 www-client/servoshell ~amd64 ~arm64
-x11-terms/ghostty **
-x11-terms/ghostty-terminfo **
+gui-terms/ghostty **
+gui-terms/ghostty-terminfo **
 sys-boot/refind-bin ~amd64 ~arm64
 media-sound/spotifyd **
 media-sound/shairport-sync ~amd64 ~arm64

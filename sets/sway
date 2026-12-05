@@ -27,7 +27,7 @@ media-sound/wiremix
 net-misc/keychain
 app-shells/powerline-go
 x11-misc/vju
-x11-terms/ghostty
+gui-terms/ghostty
 #www-client/firefox
 www-client/servoshell
 x11-libs/libnotify

@@ -21,7 +21,7 @@ app-misc/ddcutil
 media-video/uxplay
 net-misc/keychain
 x11-misc/vju
-x11-terms/ghostty
+gui-terms/ghostty
 #www-client/firefox
 www-client/servoshell
 x11-libs/libnotify
