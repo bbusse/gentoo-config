@@ -47,3 +47,7 @@ gui-apps/wtype ~amd64 ~arm64
 =sys-fs/zfs-9999 **
 net-misc/provisioner ~amd64 ~arm64
 net-dns/mdns-discover ~amd64 ~arm64
+# No riscv keyword
+net-misc/keychain **
+<gui-apps/mako-9999 **
+gui-libs/gtk4-layer-shell **

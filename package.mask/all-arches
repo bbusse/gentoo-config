@@ -1,0 +1,2 @@
+# Masks for every arch. gentoo-build and image-builder copy this
+# directory, arch specific masks live in profile.ARCH/package.mask
