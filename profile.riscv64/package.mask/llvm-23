@@ -1,0 +1,4 @@
+# riscv64 only. mesa supports LLVM up to 22, rust and clang would pull in a
+# second LLVM
+>=llvm-core/llvm-23
+>=llvm-runtimes/openmp-23

@@ -1,0 +1,3 @@
+# riscv64 only, pairs with package.mask/llvm-23. llvm-r1 defaults to the
+# newest LLVM_SLOT
+llvm_slot_23
