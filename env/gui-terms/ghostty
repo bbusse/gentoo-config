@@ -1,0 +1,10 @@
+# riscv64 only. graphene uses GCC vector headers there, which Zig 0.17
+# translate-c rejects (bugs.gentoo.org/986163). ghostty translates the GTK
+# headers for the version numbers only, graphene's scalar types do for that
+post_src_prepare() {
+	[[ ${ARCH} == riscv ]] || return 0
+
+	sed -i '/extra_args: \[\]const \[\]const u8 = /s/&\.{}/\&.{ "-DGRAPHENE_SIMD_BENCHMARK", "-DGRAPHENE_HAS_SCALAR" }/' \
+		pkg/translate-c/build.zig || die
+	grep -q GRAPHENE_HAS_SCALAR pkg/translate-c/build.zig || die
+}
